@@ -21,6 +21,8 @@ I ship AI products end to end, from the prompt and the workflow to the database,
 
 ### Featured projects
 
+> 🖼️ **[See screenshots of Pierre, Mirrow and Ghoosted →](https://github.com/themirowai-alt/showcase)**
+
 | Project | What it is | Stack |
 |---|---|---|
 | [**AI Automation Demos**](https://github.com/themirowai-alt/ai-automation-demos) | Lead qualification → CRM and client onboarding, as importable n8n workflows | n8n · LLM · OpenRouter |
